@@ -1,0 +1,20 @@
+[
+  {
+    "id": "1",
+    "title": "Getting Started with React",
+    "author": "Alice",
+    "content": "React makes it painless to create interactive UIs.",
+    "tags": ["react", "javascript"],
+    "createdAt": "2024-01-01T10:00:00Z",
+    "updatedAt": "2024-01-01T10:00:00Z"
+  },
+  {
+    "id": "2",
+    "title": "Understanding JavaScript Closures",
+    "author": "Bob",
+    "content": "Closures are functions that have access to variables from another function’s scope.",
+    "tags": ["javascript", "functions"],
+    "createdAt": "2024-01-02T12:00:00Z",
+    "updatedAt": "2024-01-02T12:00:00Z"
+  }
+]
