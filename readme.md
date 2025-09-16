@@ -27,5 +27,5 @@ A simple web application to **create, manage, and display posts**. Built with **
 ### Clone Repository
 
 ```bash
-git clone https://github.com/your-username/post-management-app.git
+git clone https://github.com/RJagathiswar/post-management-app.git
 cd post-management-app
